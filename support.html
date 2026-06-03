@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SplitLens Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #06050c;
+      --card: #151421;
+      --border: #27243a;
+      --text: #ffffff;
+      --muted: #a5a1b6;
+      --accent: #6c63ff;
+      --green: #52c58f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top, #151421 0, var(--bg) 42%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+    .hero {
+      padding: 36px;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      background: rgba(21, 20, 33, 0.82);
+      box-shadow: 0 24px 80px rgba(0,0,0,.25);
+    }
+    h1 {
+      font-size: clamp(40px, 8vw, 72px);
+      line-height: 1;
+      margin: 0 0 14px;
+      letter-spacing: -0.05em;
+    }
+    h2 {
+      margin-top: 34px;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+    }
+    p, li { color: var(--muted); font-size: 17px; }
+    a { color: var(--accent); font-weight: 700; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .pill {
+      display: inline-block;
+      color: var(--green);
+      background: rgba(82, 197, 143, 0.13);
+      border: 1px solid rgba(82, 197, 143, 0.25);
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+    .card {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: var(--card);
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+    .card p { margin: 0; }
+    footer {
+      margin-top: 38px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="pill">SplitLens Support</div>
+      <h1>Need help with SplitLens?</h1>
+      <p>
+        SplitLens helps you track subscriptions, shared household costs, one-time purchases,
+        payment records, and receipts. This page explains common support topics and how to get help.
+      </p>
+      <p>
+        Contact: <a href="mailto:thorntonryder13@gmail.com">thorntonryder13@gmail.com</a>
+      </p>
+    </section>
+
+    <h2>Common help topics</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Restoring SplitLens Pro</h3>
+        <p>
+          Open SplitLens, go to Settings, then tap Restore Purchases. Make sure you are signed into
+          the same Apple ID that originally purchased SplitLens Pro.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Exporting your data</h3>
+        <p>
+          Open Settings and choose Export All Data to create a backup. Keep this file somewhere safe
+          before switching phones or deleting the app.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Importing a backup</h3>
+        <p>
+          Open Settings, choose Import from Backup, and select a previously exported SplitLens backup file.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Renewal reminders</h3>
+        <p>
+          Open Settings and enable Renewal Reminders. iOS may ask for notification permission before reminders can be scheduled.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Household members</h3>
+        <p>
+          Add household members to split subscriptions and shared costs. Payment records and receipts can help you keep track of who has paid.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Deleting data</h3>
+        <p>
+          SplitLens stores app data locally on your device. Removing app data or deleting the app may remove your local records unless you export a backup first.
+        </p>
+      </div>
+    </div>
+
+    <h2>About SplitLens Pro</h2>
+    <p>
+      SplitLens Pro is a one-time, non-consumable in-app purchase. It unlocks premium features such as unlimited subscriptions,
+      renewal calendar view, renewal reminders, backup/export/import tools, and advanced household payment tracking.
+    </p>
+
+    <h2>Privacy</h2>
+    <p>
+      SplitLens does not require an account. Your tracking data is stored locally on your device. For more detail, view the
+      <a href="./privacy.html">SplitLens Privacy Policy</a>.
+    </p>
+
+    <footer>
+      <p>© 2026 Baylen Ryder Thornton. All rights reserved.</p>
+      <p>Last updated: June 2, 2026</p>
+    </footer>
+  </main>
+</body>
+</html>
